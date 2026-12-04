@@ -22,6 +22,7 @@ window.BO_VERSOES = {
   ],
 
   'termo-responsabilidade': [
+    { v: '1.4', data: '2026-12-04', nota: 'Exemplos dos campos do autor trocados por dados fictícios' },
     { v: '1.3', data: '2026-10-31', nota: 'Tema claro / escuro partilhado com o hub' },
     { v: '1.2', data: '2026-09-09', nota: 'Ajustes' },
     { v: '1.1', data: '2026-09-07', nota: 'Modelo Word atualizado' },
