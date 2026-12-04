@@ -1,7 +1,15 @@
 # Webapps-BO — notas para o Claude
 
-Hub de ferramentas internas da BO Associados, publicado no GitHub Pages a partir de `main`.
+Hub de ferramentas internas da BO Associados, publicado a partir de `main`.
 Tudo é mudado por pull request, que o utilizador aprova.
+
+## Publicação e acesso
+
+- Endereço: https://app.boassociados.pt — Cloudflare Workers (ficheiros estáticos), publicado automaticamente pelo Workers Builds a cada merge no `main`. Configuração em `wrangler.jsonc`; o que não é para servir fica em `.assetsignore`.
+- Só entra quem fizer login no Cloudflare Access (código por email, só emails @boassociados.com). O Access configura-se no painel da Cloudflare, não no repositório.
+- `workers_dev` e `preview_urls` ficam desligados: seriam endereços sem login. Não os ligar.
+- Nunca pôr dados pessoais ou sensíveis no repositório (nem em exemplos de campos): o histórico do Git guarda tudo.
+- Durante a migração, o GitHub Pages antigo (boassociados.github.io/Webapps-BO) ainda pode estar ativo.
 
 ## Estrutura
 

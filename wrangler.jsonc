@@ -1,0 +1,21 @@
+// Configuração da Cloudflare (Workers com ficheiros estáticos).
+// O site é publicado automaticamente pela Cloudflare (Workers Builds) quando há merge no main.
+// O acesso é controlado pelo Cloudflare Access (Zero Trust), configurado no painel da Cloudflare.
+{
+  "name": "webapps-bo",
+  "compatibility_date": "2026-12-01",
+
+  // Os ficheiros do site estão na raiz do repositório (o .assetsignore exclui o que não é para servir).
+  "assets": {
+    "directory": "."
+  },
+
+  // Só existe o endereço protegido pelo login.
+  "routes": [
+    { "pattern": "app.boassociados.pt", "custom_domain": true }
+  ],
+
+  // Desligados de propósito: seriam endereços alternativos sem login (*.workers.dev e pré-visualizações).
+  "workers_dev": false,
+  "preview_urls": false
+}
