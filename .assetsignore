@@ -1,0 +1,9 @@
+# Ficheiros do repositório que não são para publicar no site
+.git
+.github
+.assetsignore
+wrangler.jsonc
+node_modules
+/CLAUDE.md
+/README.md
+ferramentas/sapatas/testes/
